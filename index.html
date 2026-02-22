@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio | 개인 포트폴리오</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Noto+Sans+KR:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- 로고 & 네비게이션 -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#" class="logo">AI를 잘 다루는 사람</a>
+      <button type="button" class="nav-toggle" aria-label="메뉴 열기">
+        <span class="hamburger"></span>
+        <span class="hamburger"></span>
+        <span class="hamburger"></span>
+      </button>
+      <nav class="nav">
+        <ul class="nav-list">
+          <li><a href="#hero" class="nav-link">Home</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 히어로 섹션 -->
+    <section id="hero" class="hero">
+      <div class="hero-bg">
+        <div class="hero-image" role="img" aria-label="히어로 배경 이미지"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-gradient"></div>
+      </div>
+      <div class="container hero-content">
+        <h1 class="hero-title">
+          <span class="hero-title-line">안녕하세요,</span>
+          <span class="hero-title-line accent">박성진</span>
+          <span class="hero-title-line">입니다.</span>
+        </h1>
+        <p class="hero-desc">웹과 사용자 경험을 사랑하는 개발자입니다. 아이디어를 현실로 만듭니다.</p>
+        <a href="#projects" class="btn btn-primary">프로젝트 보기</a>
+      </div>
+      <div class="hero-scroll">
+        <span class="hero-scroll-text">Scroll</span>
+        <span class="hero-scroll-line"></span>
+      </div>
+    </section>
+
+    <!-- 프로젝트 섹션 -->
+    <section id="projects" class="projects">
+      <div class="container">
+        <h2 class="section-title">프로젝트</h2>
+        <p class="section-desc">최근 작업한 프로젝트들을 소개합니다.</p>
+        <ul class="project-grid">
+          <li class="project-card">
+            <div class="project-image-wrap">
+              <div class="project-image project-image-1"></div>
+              <span class="project-tag">Web</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">E-Commerce 플랫폼</h3>
+              <p class="project-desc">반응형 쇼핑몰 웹사이트. 결제 연동, 장바구니, 관리자 대시보드 구현.</p>
+              <a href="#" class="project-link">자세히 보기 →</a>
+            </div>
+          </li>
+          <li class="project-card">
+            <div class="project-image-wrap">
+              <div class="project-image project-image-2"></div>
+              <span class="project-tag">App</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">할 일 관리 앱</h3>
+              <p class="project-desc">드래그 앤 드롭, 필터, 로컬 스토리지 기반의 투두 리스트 애플리케이션.</p>
+              <a href="#" class="project-link">자세히 보기 →</a>
+            </div>
+          </li>
+          <li class="project-card">
+            <div class="project-image-wrap">
+              <div class="project-image project-image-3"></div>
+              <span class="project-tag">UI/UX</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">대시보드 디자인 시스템</h3>
+              <p class="project-desc">재사용 가능한 컴포넌트와 다크 모드를 지원하는 디자인 시스템.</p>
+              <a href="#" class="project-link">자세히 보기 →</a>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Contact 폼 섹션 -->
+    <section id="contact" class="contact">
+      <div class="container">
+        <h2 class="section-title">연락하기</h2>
+        <p class="section-desc">프로젝트 문의나 협업 제안은 아래 폼으로 보내주세요.</p>
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="name">이름</label>
+            <input type="text" id="name" name="name" required placeholder="홍길동" autocomplete="name">
+            <span class="form-error" id="nameError"></span>
+          </div>
+          <div class="form-group">
+            <label for="email">이메일</label>
+            <input type="email" id="email" name="email" required placeholder="hello@example.com" autocomplete="email">
+            <span class="form-error" id="emailError"></span>
+          </div>
+          <div class="form-group">
+            <label for="message">메시지</label>
+            <textarea id="message" name="message" required placeholder="메시지를 입력해 주세요." rows="5"></textarea>
+            <span class="form-error" id="messageError"></span>
+          </div>
+          <button type="submit" class="btn btn-primary btn-submit">보내기</button>
+        </form>
+        <div class="contact-success" id="contactSuccess" aria-hidden="true">
+          <p>메시지가 전송되었습니다. 빠른 시일 내에 답변 드리겠습니다.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p class="footer-text">© 2025 Portfolio. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
